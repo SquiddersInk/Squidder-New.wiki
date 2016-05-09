@@ -1,1 +1,10 @@
 # Meet the Team!
+
+* Geoffrey: Geoffrey "Geoff" Jiang has been this team's rock. He pushes the team forward, always making sure everything gets done. Geoff also works alongside the coders being a key contributor and lead on the main page. He has been an integral part of the SquidderInk joining on May 3rd, and being one of the 3 founding members. 
+
+![](http://i.imgur.com/wcstzMx.png)
+
+
+* Surin: Surin "Dream" Rao has been this team's lead programmer for the Register page. He is always prepared and has his code up to GitHub. He is also the GitHub manager, helping with some of the wikis, and keeping the repository clean and updated. He has been an integral part of the SquidderInk joining on May 3rd and being one of the 3 founding members.
+
+![](http://i.imgur.com/mwMqj6W.png)
