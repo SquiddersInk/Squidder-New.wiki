@@ -1,8 +1,25 @@
 A Daily Summary of what was accomplished. 
 
 # May 3rd 2016: Scrum 1
-Before Scrum:
-We are just about to get started and are going to modify the code.
 
-After Scrum:
 We were able to accomplish many things. Zhuoen worked on the database with the help of Geoffrey, and Surin worked on the login page. Things are coming along nicely!
+
+# May 5th 2016 : Scrum 2
+
+Today Zhuoen and Geoffrey worked hard on the edit page, and helped it come forward as usual. The page is coming together, with the key features coming into play. Surin worked on the register page, making it look nicer and more connected to the other pages.
+
+
+# May 9th 2016: Scrum 3
+
+Today was a very successful day! We were able to move forward with solving the problem of the connecting pages. We have an idea now what the problem might be and are one step closer to solving it. The problem was that when you would login it wouldn't connect to the edit page, it would print the message though.
+
+# May 11th 2016 :Scrum 4
+
+Today we finally solved the connecting pages part! It turns out you can't have any code before the php, wow! Now that the pages are coming together things are looking good for the team!
+
+# May 13th 2016: Scrum 5
+
+The About and Help pages have come along nicely thanks to Geoffrey. Surin helped to work connect the pages, and worked hard on the The NavBar, adding in some cool functions and removing the unnecessary or misplaced items. The search function has improved, and the boxes are looking nicer because of the new style. New background and box styles have been added by Zhuoen, making the site look even nicer!
+
+
+# May 17th 2016: Scrum 6
