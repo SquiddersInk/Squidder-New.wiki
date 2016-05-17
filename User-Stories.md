@@ -11,4 +11,4 @@ User Stories:
 
 
 * BoatyMcBoatFace -             
-"I love this because it is not blocked! If you could get it out to more people that would be great. If you add a delete post button that would be cool"
+"I love this because it is not blocked! If you could get it out to more people that would be great. IF you add a cooler style that would be nice. 
