@@ -7,7 +7,7 @@ User Stories:
 "I think your game stuff is cool. I just use this in my spare time. One thing is you should add a team picture so I know who to thank."
 
 * RedStar -                                                                                                                                   
-"I LOVE THIS. I USE THIS 24/7. If you guys could add stuff hat would be cool."
+"I LOVE THIS. I USE THIS 24/7. If you guys could add stuff that would be cool."
 
 
 * BoatyMcBoatFace -             
