@@ -10,8 +10,7 @@ Burndown Chart
 8. Add different accounts
 9. Add a time stamp
 10. Add comments
-11. Polish the database
+11. Polish the database/ fix sql code
 12. Have a catchy title
 13. Connect all the pages
-14. Fix the database sql code
-15. 
+14. Add posts
