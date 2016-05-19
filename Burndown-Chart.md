@@ -13,7 +13,7 @@ Burndown Chart
 11. Polish the database/ fix sql code
 12. Have a catchy title
 13. Connect all the pages
-14. Add posts
+14. Add profile page
 
 
 ![](http://i.imgur.com/P0jp085.png)
