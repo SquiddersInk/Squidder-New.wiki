@@ -1,5 +1,8 @@
 Burndown Chart
 
+
+
+![](http://i.imgur.com/P0jp085.png)
 1. Add search function 
 2. Add about page
 3. Add help page
